@@ -62,7 +62,7 @@ input,textarea{font:inherit;font-size:max(16px,1rem);color:var(--ink);background
 .tc{border-top:1px solid var(--line);padding:0.75rem 0}.tc b{display:block}.tc p{font-size:max(12px,0.9375rem);color:var(--mut)}
 .ab{display:flex;gap:0.25rem;background:var(--lil);border-radius:12px;padding:0.25rem;margin:1.125rem 0}.ab button{flex:1 1 auto;min-height:44px;padding:0 0.75rem;border-radius:9px;font-weight:500;color:var(--mut)}.ab button[aria-current=true]{background:var(--bg);color:var(--acc);font-weight:700}
 html{font-size:var(--fz,16px)}header .w{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.az{flex:none;display:flex;background:#fff;border:1px solid #b9b0e6;border-radius:10px}.az button{min-width:44px;min-height:44px;font-size:18px;font-weight:700;color:var(--acc);padding:0}.az button+button{border-left:1px solid #b9b0e6}.az button:disabled{opacity:.45;cursor:default}
+.az{flex:none;display:flex;background:#fff;border:1px solid #b9b0e6;border-radius:8px}.az button{position:relative;width:28px;height:26px;font-size:13px;line-height:1;font-weight:700;color:var(--acc);padding:0}.az button::after{content:"";position:absolute;inset:-9px 0}.az button:first-child::after{left:-14px}.az button:last-child::after{right:-14px}.az button+button{border-left:1px solid #b9b0e6}.az button:disabled{opacity:.45;cursor:default}
 @media(max-width:600px){html{font-size:var(--fz,14px)}.w{padding-inline:16px}header{padding:12px 0}h1{font-size:19px;line-height:1.2}header p{font-size:14px;margin-top:3px}body:not([data-i]) header p{display:none}h2{margin-top:1.5rem}nav .w{gap:0}nav button{min-height:46px}.bt{min-height:44px}}
 </style>
 <main class="w" id="m"></main>
